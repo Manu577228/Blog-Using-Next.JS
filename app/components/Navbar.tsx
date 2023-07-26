@@ -23,7 +23,7 @@ function Navbar() {
           </Link>
           <Link
             className="text-white/90 hover:text-white"
-            href="http://manu-portfolio-3d.firebaseapp.com"
+            href="https://manu-portfolio-woad.vercel.app/"
           >
             <SiAboutdotme />
           </Link>
