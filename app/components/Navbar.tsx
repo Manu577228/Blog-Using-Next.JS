@@ -17,7 +17,7 @@ function Navbar() {
         <div className="flex flex-row justify-center sm:justify-evenly align-middle gap-4 text-white text-4xl lg:text-5xl">
           <Link
             className="text-white/90 hover:text-white"
-            href="https://www.youtube.com/shorts/_rvfKJ4Mak8"
+            href="https://www.youtube.com/@sing-with-Bharadwaj"
           >
             <FaYoutube />
           </Link>
