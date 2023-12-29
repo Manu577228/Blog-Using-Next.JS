@@ -17,13 +17,13 @@ function Navbar() {
         <div className="flex flex-row justify-center sm:justify-evenly align-middle gap-4 text-white text-4xl lg:text-5xl">
           <Link
             className="text-white/90 hover:text-white"
-            href="https://www.youtube.com/@bharadwaj-gaming"
+            href="https://www.youtube.com/shorts/_rvfKJ4Mak8"
           >
             <FaYoutube />
           </Link>
           <Link
             className="text-white/90 hover:text-white"
-            href="https://manu-portfolio-woad.vercel.app/"
+            href="https://manu-bharadwaj-bn-portfolio.firebaseapp.com/"
           >
             <SiAboutdotme />
           </Link>
@@ -35,7 +35,7 @@ function Navbar() {
           </Link>
           <Link
             className="text-white/90 hover:text-white"
-            href="https://www.linkedin.com/in/manu-bharadwaj-bn-3507a345"
+            href="https://www.linkedin.com/in/manu-bharadwaj-3507a345"
           >
             <FaLinkedin />
           </Link>
