@@ -23,7 +23,7 @@ function Navbar() {
           </Link>
           <Link
             className="text-white/90 hover:text-white"
-            href="https://manu-bharadwaj-bn-portfolio.firebaseapp.com/"
+            href="https://manu-bharadwaj-bn-portfolio.netlify.app"
           >
             <SiAboutdotme />
           </Link>
