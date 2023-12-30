@@ -23,7 +23,7 @@ function Navbar() {
           </Link>
           <Link
             className="text-white/90 hover:text-white"
-            href="https://manu-bharadwaj-bn-portfolio.netlify.app"
+            href="https://manu-bharadwaj-minimal-portfolio.vercel.app/"
           >
             <SiAboutdotme />
           </Link>
